@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ru.notebuns.fluidfix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SimAssemblyContraptionFluidMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

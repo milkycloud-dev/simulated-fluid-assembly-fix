@@ -1,0 +1,38 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="sim_fluid_assembly_fix"
+version="1.0.0"
+displayName="Simulated Fluid Assembly Fix"
+authors="milkycloud-dev"
+logoFile="sim_fluid_assembly_fix_icon.png"
+displayURL="https://github.com/milkycloud-dev/simulated-fluid-assembly-fix"
+description='''
+Prevents Create Simulated Physics Assembler from assembling water/lava/fluid blocks into physics sub-levels (fixes water-as-physics-object crashes).
+'''
+
+[[mixins]]
+config="sim_fluid_assembly_fix.mixins.json"
+
+[[dependencies.sim_fluid_assembly_fix]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.sim_fluid_assembly_fix]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.sim_fluid_assembly_fix]]
+    modId="simulated"
+    type="required"
+    versionRange="[1.0,)"
+    ordering="AFTER"
+    side="BOTH"
